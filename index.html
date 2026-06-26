@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ice Cream Paradise</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#fff5f8;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#ff69b4;
+color:white;
+position:sticky;
+top:0;
+}
+
+.logo{
+font-size:30px;
+font-weight:bold;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+margin-left:20px;
+font-weight:bold;
+}
+
+.hero{
+height:90vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(rgba(255,105,180,.4),rgba(255,182,193,.4)),
+url('https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+.hero p{
+font-size:22px;
+margin:20px 0;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:white;
+color:#ff1493;
+text-decoration:none;
+border-radius:40px;
+font-weight:bold;
+}
+
+section{
+padding:70px 10%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+color:#ff1493;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 20px rgba(0,0,0,.15);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card h3{
+padding:15px;
+color:#ff1493;
+}
+
+.card p{
+padding:0 15px 20px;
+}
+
+footer{
+background:#ff69b4;
+color:white;
+text-align:center;
+padding:25px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+<div class="logo">🍦 Ice Cream</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Flavours</a>
+<a href="#">About</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<div>
+<h1>Sweet & Creamy Happiness</h1>
+<p>Fresh • Delicious • Handmade Ice Cream</p>
+<a href="#" class="btn">Order Now</a>
+</div>
+</section>
+
+<section>
+
+<h2 class="title">Popular Flavours</h2>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?auto=format&fit=crop&w=600&q=80">
+<h3>Chocolate</h3>
+<p>Rich creamy chocolate with premium cocoa.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=600&q=80">
+<h3>Strawberry</h3>
+<p>Made with fresh strawberries and milk.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1557142046-c704a3adf364?auto=format&fit=crop&w=600&q=80">
+<h3>Vanilla</h3>
+<p>Classic vanilla made with natural ingredients.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<h3>🍨 Ice Cream Paradise</h3>
+<p>Fresh Happiness in Every Scoop</p>
+<p>© 2026 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
